@@ -11,7 +11,6 @@ export const profile = [
   ['University', 'Drs. Kiran and Pallavi Patel Global University'],
   ['Duration', 'Aug 2023 – Apr 2027 (expected)'],
   ['CGPA', '8.05'],
-  ['Location', 'Vadodara, Gujarat, India'],
 ]
 
 export const skills = [

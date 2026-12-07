@@ -61,7 +61,7 @@ export default function Contact() {
         <div className="space-y-4">
           <div className="flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-sm text-emerald-900">
             <span className="size-2.5 shrink-0 rounded-full bg-emerald-500" aria-hidden="true" />
-            <span><strong>Available for Data Analytics Internships / Full-Time Roles</strong> · Vadodara / Remote</span>
+            <span><strong>Available for Data Analytics Internships / Full-Time Roles</strong> · Anywhere in India</span>
           </div>
           <ul className="space-y-3">
             {channels.map(([label, icon, text, href, isEmail]) => (
