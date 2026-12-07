@@ -45,7 +45,7 @@ export default function Hero() {
             <Button href={site.resume} variant="secondary" download><Download size={16} /> Download Resume</Button>
             <Button href="#contact" variant="ghost"><Mail size={16} /> Contact Me</Button>
           </div>
-          <p className="mt-7 flex items-center gap-2 text-sm"><GraduationCap size={16} className="text-accent" /> B.Tech, expected 2027 · Open to internships &amp; full-time roles across India</p>
+          <p className="mt-7 flex items-center gap-2 text-sm"><GraduationCap size={16} className="text-accent" /> B.Tech, expected 2027 · Open to internships and full-time roles across India</p>
         </motion.div>
         {site.photo
           ? <img src={site.photo} alt={`Portrait of ${site.name}`} width="480" height="560" className="mx-auto w-full max-w-sm rounded-2xl border border-line object-cover shadow-xl" />
