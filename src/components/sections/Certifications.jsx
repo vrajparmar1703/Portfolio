@@ -28,7 +28,7 @@ export default function Certifications() {
       {achievements.length > 0 && (
         <div className="mt-10">
           <h3 className="text-lg font-bold text-ink">Achievements</h3>
-          <div className="mt-4 grid gap-5 sm:grid-cols-2">
+          <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {achievements.map((a, i) => (
               <Reveal key={a.title} delay={i * 0.06} className="flex items-start gap-4 rounded-2xl border border-line bg-surface p-5 shadow-sm transition-colors hover:border-sky-500/50">
                 <span className="shrink-0 rounded-xl bg-tint p-3 text-accent">

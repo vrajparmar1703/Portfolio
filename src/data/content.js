@@ -114,6 +114,16 @@ export const certificates = [
 
 export const achievements = [
   {
+    title: '1st Prize – Tug of War',
+    category: 'Sports Achievement',
+    detail: 'Won 1st prize in Tug of War, demonstrating team coordination, endurance, and determination.',
+  },
+  {
+    title: 'Runner-Up – Cricket',
+    category: 'School Sports Promotion Foundation',
+    detail: 'Secured Runner-Up position in cricket under the School Sports Promotion Foundation.',
+  },
+  {
     title: '3rd Place – Cricket',
     category: 'Sports Achievement',
     detail: 'Secured 3rd place in cricket, reflecting teamwork, strategy, and competitive spirit.',
