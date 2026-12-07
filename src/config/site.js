@@ -10,7 +10,7 @@ export const site = {
   github: 'https://github.com/vrajparmar1703',
 
   resume: '/resume/Vraj_Parmar_Resume.pdf', // file inside /public
-  photo: '',      // e.g. '/images/profile.jpg' (replaces the hero illustration)
+  photo: '/images/profile.jpg', // file inside /public (replaces the hero illustration)
 
   // Set to false to show "Client A, B, C" instead of real client names.
   // Get Isecurify's permission before publishing the names.

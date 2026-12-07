@@ -29,11 +29,14 @@ function Illustration() {
 
 export default function Hero() {
   return (
-    <section id="home" className="border-b border-line bg-gradient-to-b from-tint to-canvas">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.1fr_1fr]">
+    <section id="home" className="overflow-hidden border-b border-line bg-gradient-to-b from-tint via-canvas to-canvas">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-          <p className="text-lg font-semibold text-accent">Hi, I'm {site.name}</p>
-          <h1 className="mt-3 text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl">
+          <p className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/80 px-3 py-1 text-xs font-bold tracking-[0.18em] text-accent uppercase shadow-xs">
+            Data Analytics Portfolio
+          </p>
+          <p className="mt-4 text-lg font-semibold text-ink">Hi, I'm <span className="text-accent">{site.name}</span></p>
+          <h1 className="mt-2 text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl">
             Turning Data Into <span className="text-accent">Meaningful Insights</span>
           </h1>
           <p className="mt-4 font-medium text-ink">Python • MySQL • Excel • Power BI • Tableau • Google Looker</p>
@@ -48,7 +51,31 @@ export default function Hero() {
           <p className="mt-7 flex items-center gap-2 text-sm"><GraduationCap size={16} className="text-accent" /> B.Tech, expected 2027 · Open to internships and full-time roles across India</p>
         </motion.div>
         {site.photo
-          ? <img src={site.photo} alt={`Portrait of ${site.name}`} width="480" height="560" className="mx-auto w-full max-w-sm rounded-2xl border border-line object-cover shadow-xl" />
+          ? (
+            <motion.div
+              initial={{ opacity: 0, scale: 0.96 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="relative mx-auto w-full max-w-[340px]"
+            >
+              <div className="pointer-events-none absolute -inset-4 rounded-full bg-accent/15 blur-3xl" aria-hidden="true" />
+              <figure className="relative rounded-[1.75rem] border border-line bg-white p-3 shadow-2xl shadow-slate-900/10">
+                <div className="overflow-hidden rounded-2xl bg-mist">
+                  <img
+                    src={site.photo}
+                    alt={`Portrait of ${site.name}`}
+                    width="480"
+                    height="600"
+                    className="aspect-[4/5] w-full object-cover object-top"
+                  />
+                </div>
+                <figcaption className="mt-3 flex items-center justify-between px-1.5 text-xs font-semibold text-ink">
+                  <span>Aspiring Data Analyst</span>
+                  <span className="rounded-full bg-tint px-2.5 py-0.5 text-accent-dark">Python · SQL · BI</span>
+                </figcaption>
+              </figure>
+            </motion.div>
+          )
           : <Illustration />}
       </div>
     </section>
