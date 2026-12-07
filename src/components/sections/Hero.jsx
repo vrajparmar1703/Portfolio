@@ -32,13 +32,12 @@ export default function Hero() {
     <section id="home" className="overflow-hidden border-b border-line bg-gradient-to-b from-tint via-canvas to-canvas">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-          <p className="inline-flex items-center gap-2 rounded-full border border-blue-200 bg-white/80 px-3 py-1 text-xs font-bold tracking-[0.18em] text-accent uppercase shadow-xs">
-            Data Analytics Portfolio
-          </p>
-          <p className="mt-4 text-lg font-semibold text-ink">Hi, I'm <span className="text-accent">{site.name}</span></p>
-          <h1 className="mt-2 text-4xl leading-tight font-extrabold tracking-tight sm:text-5xl">
-            Turning Data Into <span className="text-accent">Meaningful Insights</span>
+          <h1 className="text-4xl leading-[1.08] font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+            Hi, I&apos;m <span className="text-accent">{site.name}</span>
           </h1>
+          <h2 className="mt-4 text-xl font-bold text-ink sm:text-2xl">
+            Turning Data Into <span className="text-accent">Meaningful Insights</span>
+          </h2>
           <p className="mt-4 font-medium text-ink">Python • MySQL • Excel • Power BI • Tableau • Google Looker</p>
           <p className="mt-4 max-w-xl leading-relaxed">
             BTech Computer Engineering student passionate about Data Analytics. I enjoy identifying patterns and transforming raw data into meaningful insights that support decision-making.
