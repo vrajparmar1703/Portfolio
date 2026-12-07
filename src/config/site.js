@@ -27,7 +27,7 @@ export const site = {
   },
 
   certificates: {
-    codewithharry: { url: '', image: '' },
+    codewithharry: { url: 'https://drive.google.com/file/d/1vwgx7HGMkV1hUjoskE1HX6O9I64K-9UB/view?usp=sharing', image: '' },
     edunet:        { url: 'https://drive.google.com/file/d/1OzGiz5jdNVLH2H5pxzqsg0yAJYcv-3HJ/view?usp=sharing', image: '' },
     bharatcares:   { url: 'https://drive.google.com/file/d/1sG4Jb7iUoavm_2l0HohAnDdLDmnzqdk8/view?usp=drivesdk', image: '' },
     ibmgenai:      { url: 'https://www.credly.com/badges/6b6eaa73-45e2-4c74-9e20-8af83ec9dd34/linked_in_profile', image: '' },
