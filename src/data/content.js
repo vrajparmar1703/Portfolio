@@ -111,3 +111,11 @@ export const certificates = [
   { id: 'ibmgenai', name: 'Getting Started with Generative AI', org: 'IBM', meta: 'Issued Jun 2026' },
   { id: 'tataforage', name: 'Gen AI Powered Data Analytics Job Simulation', org: 'Tata · Forage', meta: 'Issued Jul 2026' },
 ]
+
+export const achievements = [
+  {
+    title: '3rd Place – Cricket',
+    category: 'Sports Achievement',
+    detail: 'Secured 3rd place in cricket, reflecting teamwork, strategy, and competitive spirit.',
+  },
+]
