@@ -31,5 +31,6 @@ export const site = {
     edunet:        { url: '', image: '' },
     bharatcares:   { url: 'https://drive.google.com/file/d/1sG4Jb7iUoavm_2l0HohAnDdLDmnzqdk8/view?usp=drivesdk', image: '' },
     ibmgenai:      { url: 'https://www.credly.com/badges/6b6eaa73-45e2-4c74-9e20-8af83ec9dd34/linked_in_profile', image: '' },
+    tataforage:    { url: '', image: '' },
   },
 }
