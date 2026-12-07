@@ -35,25 +35,7 @@ export default function Navbar() {
     <header className="sticky top-0 z-40 border-b border-line bg-canvas/95 backdrop-blur">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5" aria-label="Main">
         <a href="#home" className="flex items-center gap-2.5 font-display font-bold text-ink">
-          <svg viewBox="0 0 64 64" fill="none" className="size-9 shrink-0 rounded-lg shadow-xs" aria-hidden="true">
-            <defs>
-              <linearGradient id="navCard" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stopColor="#0f172a" />
-                <stop offset="100%" stopColor="#1e293b" />
-              </linearGradient>
-              <linearGradient id="navLine" x1="14" y1="42" x2="50" y2="16" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stopColor="#60a5fa" />
-                <stop offset="100%" stopColor="#38bdf8" />
-              </linearGradient>
-            </defs>
-            <rect width="64" height="64" rx="16" fill="url(#navCard)" />
-            <rect x="14" y="42" width="8" height="10" rx="2.5" fill="#2563eb" fillOpacity="0.7" />
-            <rect x="28" y="34" width="8" height="18" rx="2.5" fill="#3b82f6" fillOpacity="0.85" />
-            <rect x="42" y="25" width="8" height="27" rx="2.5" fill="#38bdf8" />
-            <path d="M14 27L25 38L36 25L50 15" stroke="url(#navLine)" strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
-            <circle cx="50" cy="15" r="4" fill="#ffffff" />
-            <circle cx="50" cy="15" r="2" fill="#38bdf8" />
-          </svg>
+          <img src="/favicon.svg?v=2" alt="" width="36" height="36" className="size-9 shrink-0 rounded-lg shadow-sm" />
           {site.name}
         </a>
         <ul className="hidden lg:flex">{links}</ul>
