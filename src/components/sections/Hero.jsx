@@ -35,7 +35,10 @@ export default function Hero() {
           <h1 className="font-sans text-5xl leading-[1.06] font-black tracking-tight text-ink sm:text-6xl lg:text-7xl">
             Hi, I&apos;m <span className="text-accent">{site.name}</span>
           </h1>
-          <h2 className="mt-5 text-2xl font-bold text-ink sm:text-3xl">
+          <p className="mt-4 text-2xl font-bold text-ink sm:text-3xl">
+            I am a <span className="text-accent">Data Analyst</span>
+          </p>
+          <h2 className="mt-2 text-xl font-semibold text-ink sm:text-2xl">
             Turning Data Into <span className="text-accent">Meaningful Insights</span>
           </h2>
           <p className="mt-5 text-sm font-bold tracking-wide text-accent">Python • MySQL • Excel • Power BI • Tableau • Google Looker</p>
