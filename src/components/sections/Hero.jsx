@@ -32,14 +32,14 @@ export default function Hero() {
     <section id="home" className="overflow-hidden border-b border-line bg-gradient-to-b from-tint via-canvas to-canvas">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
-          <h1 className="text-4xl leading-[1.08] font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+          <h1 className="font-sans text-5xl leading-[1.06] font-black tracking-tight text-ink sm:text-6xl lg:text-7xl">
             Hi, I&apos;m <span className="text-accent">{site.name}</span>
           </h1>
-          <h2 className="mt-4 text-xl font-bold text-ink sm:text-2xl">
+          <h2 className="mt-5 text-2xl font-bold text-ink sm:text-3xl">
             Turning Data Into <span className="text-accent">Meaningful Insights</span>
           </h2>
-          <p className="mt-4 font-medium text-ink">Python • MySQL • Excel • Power BI • Tableau • Google Looker</p>
-          <p className="mt-4 max-w-xl leading-relaxed">
+          <p className="mt-5 text-sm font-bold tracking-wide text-accent">Python • MySQL • Excel • Power BI • Tableau • Google Looker</p>
+          <p className="mt-4 max-w-xl text-lg leading-relaxed text-body">
             BTech Computer Engineering student passionate about Data Analytics. I enjoy identifying patterns and transforming raw data into meaningful insights that support decision-making.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
