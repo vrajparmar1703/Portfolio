@@ -19,7 +19,7 @@ export const skills = [
   { title: 'Programming', icon: 'code', items: ['Python', 'Pandas', 'NumPy', 'SQL', 'MySQL'] },
   { title: 'Visualization & Dashboards', icon: 'dashboard', items: ['Data Visualization', 'Power BI', 'Tableau', 'Google Looker', 'Streamlit'] },
   { title: 'Tools', icon: 'tools', items: ['Advanced Excel', 'Wazuh', 'GitHub'] },
-  { title: 'AI & Cloud', icon: 'spark', items: ['Generative AI', 'Prompt Engineering', 'Cloud Computing'] },
+  { title: 'Generative AI', icon: 'spark', items: ['Generative AI', 'Prompt Engineering'] },
 ]
 
 export const projects = [
@@ -89,9 +89,9 @@ export const experience = [
   },
   {
     company: 'IBM SkillsBuild',
-    role: 'Intern – Generative AI and Cloud Computing',
+    role: 'Intern – Generative AI',
     meta: 'Jun 2026 – Aug 2026 · Remote',
-    points: ['Gained hands-on exposure to Generative AI concepts, applications, and AI-powered solutions', 'Explored cloud computing concepts, services, and cloud-based application development', 'Developed an understanding of prompt engineering and effective interaction with AI models'],
+    points: ['Gained hands-on exposure to Generative AI concepts, applications, and AI-powered solutions', 'Developed an understanding of prompt engineering and effective interaction with AI models'],
   },
 ]
 
