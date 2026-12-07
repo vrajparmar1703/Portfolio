@@ -2,6 +2,7 @@ import { ArrowRight, Check } from 'lucide-react'
 import Preview from './ui/Preview'
 import Button from './ui/Button'
 import { Github } from './ui/BrandIcons'
+import { ProjectIcon, SkillIcon } from './ui/TopicIcons'
 import { site } from '../config/site'
 
 export default function ProjectCard({ project: p, onView }) {
@@ -17,7 +18,10 @@ export default function ProjectCard({ project: p, onView }) {
           {p.status && <span className="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-1 text-amber-800">{p.status}</span>}
           <span className="text-slate-500">{p.context}</span>
         </div>
-        <h3 className={`mt-3 font-bold ${p.featured ? 'text-2xl' : 'text-lg'}`}>{p.title}</h3>
+        <h3 className={`mt-3 flex items-center gap-2.5 font-bold ${p.featured ? 'text-2xl' : 'text-lg'}`}>
+          <span className="inline-flex shrink-0 rounded-lg bg-tint p-1.5"><ProjectIcon id={p.id} size={p.featured ? 20 : 18} /></span>
+          <span>{p.title}</span>
+        </h3>
         <p className="mt-2 text-sm leading-relaxed">{p.description}</p>
         {p.featured && (
           <ul className="mt-4 grid gap-1.5 text-sm sm:grid-cols-2">
@@ -25,7 +29,12 @@ export default function ProjectCard({ project: p, onView }) {
           </ul>
         )}
         <ul className="mt-4 flex flex-wrap gap-1.5" aria-label="Technologies">
-          {p.tech.map((t) => <li key={t} className="rounded-md bg-tint px-2.5 py-1 text-xs font-medium text-accent-dark">{t}</li>)}
+          {p.tech.map((t) => (
+            <li key={t} className="inline-flex items-center gap-1.5 rounded-md bg-tint px-2.5 py-1 text-xs font-medium text-accent-dark">
+              <SkillIcon name={t} size={13} />
+              {t}
+            </li>
+          ))}
         </ul>
         <div className="mt-auto flex flex-wrap gap-3 pt-6">
           <Button onClick={() => onView(p)} aria-label={`View project: ${p.title}`}>View Project <ArrowRight size={16} /></Button>
