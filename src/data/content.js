@@ -100,5 +100,5 @@ export const certificates = [
   { id: 'edunet', name: 'Foundation on Green Skills and Artificial Intelligence', org: 'Edunet Foundation', meta: 'Issued Mar 2025 · ID: S4F25_149860' },
   { id: 'bharatcares', name: 'IBM SkillsBuild Gen AI and Cloud Computing', org: 'BharatCares', meta: 'Issued Aug 2026 · ID: BHIBMAC11638' },
   { id: 'ibmgenai', name: 'Getting Started with Generative AI', org: 'IBM', meta: 'Issued Jun 2026' },
-  { id: 'tataforage', name: 'Gen AI Powered Data Analytics Job Simulation', org: 'Tata · Forage', meta: '' },
+  { id: 'tataforage', name: 'Gen AI Powered Data Analytics Job Simulation', org: 'Tata · Forage', meta: 'Issued Jul 2026' },
 ]
