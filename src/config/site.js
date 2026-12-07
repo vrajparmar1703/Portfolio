@@ -19,7 +19,7 @@ export const site = {
   projects: {
     // image: '' uses the built-in illustration. e.g. '/images/posture.webp'
     posture:  { github: 'https://github.com/vrajparmar1703/Client-Security-Posture-Comparison-And-Analysis-', live: '', image: '' },
-    wazuh:    { github: '', live: '', image: '' },
+    wazuh:    { github: 'https://github.com/vrajparmar1703/Wazuh_Data_Analytics', live: '', image: '' },
     restaurant: { github: 'https://github.com/vrajparmar1703/Cognifyz-Data-Analytics-Project', live: '', image: '' },
     contentgen: { github: 'https://github.com/vrajparmar1703/ContentGenAI', live: '', image: '' },
     emergency:  { github: 'https://github.com/vrajparmar1703/RakshakAI-Emergency-Services-System', live: '', image: '' },
