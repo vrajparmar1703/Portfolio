@@ -4,7 +4,7 @@ import { experience } from '../../data/content'
 
 export default function Experience() {
   return (
-    <Section id="experience" title="Internship Experience" muted>
+    <Section id="experience" title="Experience" muted>
       <ol className="max-w-3xl space-y-6 border-l-2 border-sky-500/30 pl-6">
         {experience.map((job) => (
           <li key={job.company} className="relative">

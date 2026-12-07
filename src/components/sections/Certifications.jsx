@@ -7,7 +7,7 @@ import { site } from '../../config/site'
 
 export default function Certifications() {
   return (
-    <Section id="certifications" title="Certifications" muted>
+    <Section id="certifications" title="Certifications & Achievements" intro="Verified certifications, badges, and milestone achievements in Data Analytics and Generative AI." muted>
       <div className="grid gap-5 sm:grid-cols-2">
         {certificates.map((c, i) => {
           const { url, image } = site.certificates[c.id]
