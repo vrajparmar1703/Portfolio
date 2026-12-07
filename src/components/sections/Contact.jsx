@@ -5,7 +5,7 @@ import Button from '../ui/Button'
 import { Github, Linkedin } from '../ui/BrandIcons'
 import { site } from '../../config/site'
 
-const field = 'mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-400 focus:border-accent focus:outline-2 focus:outline-blue-200'
+const field = 'mt-1.5 w-full rounded-lg border border-line bg-canvas px-3.5 py-2.5 text-sm text-ink placeholder:text-slate-500 focus:border-accent focus:outline-2 focus:outline-sky-500/30'
 const topics = ['Data Analytics Role / Internship', 'Analytics Project', 'Dashboard Collaboration', 'General Inquiry']
 
 export default function Contact() {
@@ -59,13 +59,13 @@ export default function Contact() {
     <Section id="contact" title="Let's Connect" intro="Have a Data Analytics internship, full-time role, or project in mind? Reach out directly or send a quick message below.">
       <div className={site.email ? 'grid gap-8 lg:grid-cols-[1fr_1.45fr]' : 'max-w-xl'}>
         <div className="space-y-4">
-          <div className="flex items-center gap-3 rounded-xl border border-emerald-200 bg-emerald-50/70 px-4 py-3 text-sm text-emerald-900">
-            <span className="size-2.5 shrink-0 rounded-full bg-emerald-500" aria-hidden="true" />
+          <div className="flex items-center gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-300">
+            <span className="size-2.5 shrink-0 rounded-full bg-emerald-400" aria-hidden="true" />
             <span><strong>Available for Data Analytics Internships / Full-Time Roles</strong> · Anywhere in India</span>
           </div>
           <ul className="space-y-3">
             {channels.map(([label, icon, text, href, isEmail]) => (
-              <li key={label} className="flex items-center justify-between gap-3 rounded-xl border border-line bg-white p-4 shadow-xs transition-colors hover:border-blue-300">
+              <li key={label} className="flex items-center justify-between gap-3 rounded-xl border border-line bg-surface p-4 shadow-xs transition-colors hover:border-sky-500/50">
                 <div className="flex min-w-0 items-center gap-4">
                   <span className="shrink-0 rounded-lg bg-tint p-2.5 text-accent">{icon}</span>
                   <div className="min-w-0">
@@ -80,7 +80,7 @@ export default function Contact() {
                     aria-label="Copy email address"
                     className="inline-flex shrink-0 items-center gap-1.5 rounded-lg border border-line bg-mist px-3 py-1.5 text-xs font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
                   >
-                    {copied ? <><Check size={14} className="text-emerald-600" /> Copied</> : <><Copy size={14} /> Copy</>}
+                    {copied ? <><Check size={14} className="text-emerald-400" /> Copied</> : <><Copy size={14} /> Copy</>}
                   </button>
                 )}
               </li>
@@ -89,9 +89,9 @@ export default function Contact() {
         </div>
 
         {site.email && (
-          <form onSubmit={submit} className="rounded-2xl border border-line bg-white p-6 shadow-sm">
+          <form onSubmit={submit} className="rounded-2xl border border-line bg-surface p-6 shadow-sm">
             <div>
-              <p className="text-xs font-semibold tracking-wide text-slate-500 uppercase">Quick Topic</p>
+              <p className="text-xs font-semibold tracking-wide text-slate-400 uppercase">Quick Topic</p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {topics.map((t) => (
                   <button
@@ -101,7 +101,7 @@ export default function Contact() {
                     className={`rounded-full border px-3 py-1 text-xs font-medium transition-colors ${
                       subject === t
                         ? 'border-accent bg-tint text-accent-dark'
-                        : 'border-line bg-mist text-body hover:border-blue-300 hover:text-ink'
+                        : 'border-line bg-mist text-body hover:border-sky-500/50 hover:text-ink'
                     }`}
                   >
                     {t}

@@ -8,15 +8,15 @@ import { site } from '../config/site'
 export default function ProjectCard({ project: p, onView }) {
   const links = site.projects[p.id]
   return (
-    <article className={`flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-white shadow-sm transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg ${p.featured ? 'lg:grid lg:grid-cols-2' : ''}`}>
+    <article className={`flex h-full flex-col overflow-hidden rounded-2xl border border-line bg-surface shadow-sm transition hover:-translate-y-1 hover:border-sky-500/50 hover:shadow-lg hover:shadow-black/30 ${p.featured ? 'lg:grid lg:grid-cols-2' : ''}`}>
       <div className={p.featured ? 'flex items-center border-b border-line bg-tint lg:border-r lg:border-b-0' : 'border-b border-line'}>
         <div className="w-full"><Preview id={p.id} image={links.image} title={p.title} /></div>
       </div>
       <div className="flex flex-1 flex-col p-6">
         <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-          {p.featured && <span className="rounded-full bg-accent px-2.5 py-1 text-white">Featured</span>}
-          {p.status && <span className="rounded-full border border-amber-300 bg-amber-50 px-2.5 py-1 text-amber-800">{p.status}</span>}
-          <span className="text-slate-500">{p.context}</span>
+          {p.featured && <span className="rounded-full bg-accent px-2.5 py-1 text-slate-950">Featured</span>}
+          {p.status && <span className="rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-1 text-amber-300">{p.status}</span>}
+          <span className="text-slate-400">{p.context}</span>
         </div>
         <h3 className={`mt-3 flex items-center gap-2.5 font-bold ${p.featured ? 'text-2xl' : 'text-lg'}`}>
           <span className="inline-flex shrink-0 rounded-lg bg-tint p-1.5"><ProjectIcon id={p.id} size={p.featured ? 20 : 18} /></span>

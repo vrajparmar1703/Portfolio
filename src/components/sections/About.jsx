@@ -13,7 +13,7 @@ export default function About() {
           <p>I am open to internships, projects, and opportunities to learn from industry professionals.</p>
         </Reveal>
         <Reveal delay={0.1}>
-          <dl className="rounded-2xl border border-line bg-white p-6 shadow-sm">
+          <dl className="rounded-2xl border border-line bg-surface p-6 shadow-sm">
             {profile.map(([k, v]) => (
               <div key={k} className="border-b border-line py-3 first:pt-0 last:border-0 last:pb-0">
                 <dt className="text-sm">{k}</dt>

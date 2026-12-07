@@ -1,8 +1,8 @@
 /* Placeholder illustrations. They contain no real data or results. */
-const B = '#1d4ed8', M = '#60a5fa', L = '#bfdbfe', G = '#e2e8f0'
+const B = '#38bdf8', M = '#3b82f6', L = '#1e3a8a', G = '#1e293b'
 
-const Panel = ({ x, y, w, h }) => <rect x={x} y={y} width={w} height={h} rx="8" fill="#fff" stroke={G} />
-const Label = ({ x, y, children }) => <text x={x} y={y} fontSize="10" fontWeight="600" fill="#475569">{children}</text>
+const Panel = ({ x, y, w, h }) => <rect x={x} y={y} width={w} height={h} rx="8" fill="#0f172a" stroke={G} />
+const Label = ({ x, y, children }) => <text x={x} y={y} fontSize="10" fontWeight="600" fill="#cbd5e1">{children}</text>
 
 function Posture() {
   return (
@@ -10,7 +10,7 @@ function Posture() {
       <Panel x="16" y="16" w="236" h="188" /><Label x="30" y="38">Severity mix by client</Label>
       {[['Client A', [70, 50, 40]], ['Client B', [45, 65, 55]], ['Client C', [55, 40, 70]]].map(([n, v], i) => (
         <g key={n} transform={`translate(30 ${58 + i * 44})`}>
-          <text y="12" fontSize="9" fill="#64748b">{n}</text>
+          <text y="12" fontSize="9" fill="#94a3b8">{n}</text>
           <rect x="44" width={v[0]} height="18" fill={B} />
           <rect x={46 + v[0]} width={v[1]} height="18" fill={M} />
           <rect x={48 + v[0] + v[1]} width={v[2] - 30} height="18" fill={L} />
@@ -38,8 +38,8 @@ function Datawise() {
     <>
       {['Raw data', 'Process', 'KPIs', 'Dashboard'].map((s, i) => (
         <g key={s}>
-          <rect x={16 + i * 95} y="16" width="83" height="34" rx="8" fill="#fff" stroke={L} />
-          <text x={57 + i * 95} y="37" fontSize="10" fontWeight="600" textAnchor="middle" fill="#14213d">{s}</text>
+          <rect x={16 + i * 95} y="16" width="83" height="34" rx="8" fill="#0f172a" stroke={L} />
+          <text x={57 + i * 95} y="37" fontSize="10" fontWeight="600" textAnchor="middle" fill="#f8fafc">{s}</text>
         </g>
       ))}
       <Panel x="16" y="64" w="230" h="140" />
@@ -56,7 +56,7 @@ function Rakshak() {
       <Panel x="16" y="16" w="236" h="188" />
       <path d="M16 80 H252 M16 150 H252 M90 16 V204 M180 16 V204" stroke={G} strokeWidth="8" />
       <path d="M90 150 V80 H180" fill="none" stroke={B} strokeWidth="3" strokeDasharray="6 5" />
-      <circle cx="90" cy="150" r="9" fill={B} /><circle cx="180" cy="80" r="9" fill="#fff" stroke={B} strokeWidth="5" />
+      <circle cx="90" cy="150" r="9" fill={B} /><circle cx="180" cy="80" r="9" fill="#0f172a" stroke={B} strokeWidth="5" />
       <Panel x="264" y="16" w="120" h="188" /><Label x="278" y="38">Assistant</Label>
       <rect x="278" y="52" width="80" height="26" rx="10" fill={G} /><rect x="292" y="88" width="78" height="26" rx="10" fill={L} /><rect x="278" y="124" width="92" height="26" rx="10" fill={G} />
     </>
@@ -105,7 +105,7 @@ export default function Preview({ id, image, title }) {
   return (
     <div className="relative bg-tint">
       <svg viewBox="0 0 400 220" className="block w-full" role="img" aria-label={`Illustrative preview for ${title}`}><Art /></svg>
-      <span className="absolute right-2 bottom-1.5 rounded bg-white/90 px-1.5 text-[10px] text-slate-500">Illustrative preview</span>
+      <span className="absolute right-2 bottom-1.5 rounded bg-slate-900/90 px-1.5 text-[10px] text-slate-400">Illustrative preview</span>
     </div>
   )
 }

@@ -5,7 +5,7 @@ import { site } from '../../config/site'
 
 function Illustration() {
   return (
-    <figure className="rounded-2xl border border-line bg-white p-5 shadow-xl shadow-blue-900/5">
+    <figure className="rounded-2xl border border-line bg-surface p-5 shadow-xl shadow-black/40">
       <figcaption className="flex items-center justify-between text-sm">
         <span className="font-display font-bold text-ink">My analytics workflow</span>
         <span className="rounded-full bg-tint px-2.5 py-0.5 text-xs font-medium text-accent">Illustration</span>
@@ -29,7 +29,7 @@ function Illustration() {
 
 export default function Hero() {
   return (
-    <section id="home" className="overflow-hidden border-b border-line bg-gradient-to-b from-tint via-canvas to-canvas">
+    <section id="home" className="overflow-hidden border-b border-line bg-gradient-to-b from-tint/60 via-canvas to-canvas">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.15fr_0.85fr]">
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
           <h1 className="font-sans text-5xl leading-[1.06] font-black tracking-tight text-ink sm:text-6xl lg:text-7xl">
@@ -61,7 +61,7 @@ export default function Hero() {
               className="relative mx-auto w-full max-w-[340px]"
             >
               <div className="pointer-events-none absolute -inset-4 rounded-full bg-accent/15 blur-3xl" aria-hidden="true" />
-              <figure className="relative rounded-[1.75rem] border border-line bg-white p-3 shadow-2xl shadow-slate-900/10">
+              <figure className="relative rounded-[1.75rem] border border-line bg-surface p-3 shadow-2xl shadow-black/50">
                 <div className="overflow-hidden rounded-2xl bg-mist">
                   <img
                     src={site.photo}

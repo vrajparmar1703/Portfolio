@@ -13,7 +13,7 @@ export default function Skills() {
         {skills.map((g, i) => {
           const Icon = icons[g.icon]
           return (
-            <Reveal key={g.title} delay={i * 0.05} className="rounded-2xl border border-line bg-white p-6 shadow-sm transition-colors hover:border-blue-300">
+            <Reveal key={g.title} delay={i * 0.05} className="rounded-2xl border border-line bg-surface p-6 shadow-sm transition-colors hover:border-sky-500/50">
               <h3 className="flex items-center gap-3 text-lg font-bold">
                 <span className="rounded-lg bg-tint p-2 text-accent"><Icon size={20} /></span>{g.title}
               </h3>
