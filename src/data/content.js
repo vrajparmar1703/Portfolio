@@ -4,7 +4,7 @@ const clients = site.showClientNames
   ? 'Office Beacon, Valserve, and Sansera'
   : 'three clients (Client A, B, and C)'
 
-export const nav = ['Home', 'About', 'Skills', 'Projects', 'Experience', 'Certifications', 'Contact']
+export const nav = ['Home', 'About', 'Skills', 'Projects', 'Experience', 'Education', 'Certifications', 'Contact']
 
 export const profile = [
   ['Degree', 'B.Tech Computer Engineering'],
@@ -91,6 +91,16 @@ export const experience = [
     role: 'Intern – Generative AI',
     meta: 'Jun 2026 – Aug 2026 · Remote',
     points: ['Gained hands-on exposure to Generative AI concepts, applications, and AI-powered solutions', 'Developed an understanding of prompt engineering and effective interaction with AI models'],
+  },
+]
+
+export const education = [
+  {
+    degree: 'B.Tech in Computer Engineering',
+    institution: 'Drs. Kiran and Pallavi Patel Global University',
+    duration: 'Aug 2023 – Apr 2027 (Expected)',
+    cgpa: '8.05 / 10',
+    status: '8th Semester',
   },
 ]
 
