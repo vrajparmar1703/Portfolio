@@ -32,7 +32,7 @@ export default function Navbar() {
   })
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b border-line bg-canvas/95 backdrop-blur">
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5" aria-label="Main">
         <a href="#home" className="flex items-center gap-2.5 font-display font-bold text-ink">
           <span className="grid size-9 place-items-center rounded-lg bg-accent text-sm text-white">VP</span>
@@ -43,7 +43,7 @@ export default function Navbar() {
           {open ? <X /> : <Menu />}
         </button>
       </nav>
-      {open && <ul className="border-t border-line bg-white px-3 py-2 lg:hidden">{links}</ul>}
+      {open && <ul className="border-t border-line bg-canvas px-3 py-2 lg:hidden">{links}</ul>}
     </header>
   )
 }

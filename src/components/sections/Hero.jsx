@@ -29,7 +29,7 @@ function Illustration() {
 
 export default function Hero() {
   return (
-    <section id="home" className="border-b border-line bg-gradient-to-b from-tint to-white">
+    <section id="home" className="border-b border-line bg-gradient-to-b from-tint to-canvas">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-14 sm:py-20 lg:grid-cols-[1.1fr_1fr]">
         <motion.div initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.5 }}>
           <p className="text-lg font-semibold text-accent">Hi, I'm {site.name}</p>
