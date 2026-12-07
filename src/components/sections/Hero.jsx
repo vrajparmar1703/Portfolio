@@ -69,10 +69,6 @@ export default function Hero() {
                     className="aspect-[4/5] w-full object-cover object-top"
                   />
                 </div>
-                <figcaption className="mt-3 flex items-center justify-between px-1.5 text-xs font-semibold text-ink">
-                  <span>Aspiring Data Analyst</span>
-                  <span className="rounded-full bg-tint px-2.5 py-0.5 text-accent-dark">Python · SQL · BI</span>
-                </figcaption>
               </figure>
             </motion.div>
           )
