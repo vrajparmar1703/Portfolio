@@ -38,7 +38,7 @@ export default function Hero() {
           </h1>
           <p className="mt-4 font-medium text-ink">Python • MySQL • Excel • Power BI • Tableau • Google Looker</p>
           <p className="mt-4 max-w-xl leading-relaxed">
-            BTech Computer Engineering student, passionate about Data Analytics and Python automation. I enjoy identifying patterns and transforming raw information into meaningful insights that support decision-making.
+            BTech Computer Engineering student passionate about Data Analytics. I enjoy identifying patterns and transforming raw data into meaningful insights that support decision-making.
           </p>
           <div className="mt-7 flex flex-wrap gap-3">
             <Button href="#projects">Explore My Projects <ArrowRight size={16} /></Button>

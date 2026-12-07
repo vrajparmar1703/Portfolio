@@ -16,7 +16,7 @@ export const profile = [
 
 export const skills = [
   { title: 'Data Analysis', icon: 'chart', items: ['Data Analysis', 'Data Cleaning', 'Exploratory Data Analysis', 'KPI Analysis', 'Statistics', 'Problem Solving'] },
-  { title: 'Programming', icon: 'code', items: ['Python', 'Python Automation', 'Pandas', 'NumPy', 'SQL', 'MySQL'] },
+  { title: 'Programming', icon: 'code', items: ['Python', 'Pandas', 'NumPy', 'SQL', 'MySQL'] },
   { title: 'Visualization & Dashboards', icon: 'dashboard', items: ['Data Visualization', 'Power BI', 'Tableau', 'Google Looker', 'Streamlit'] },
   { title: 'Tools', icon: 'tools', items: ['Advanced Excel', 'Wazuh', 'GitHub'] },
   { title: 'AI & Cloud', icon: 'spark', items: ['Generative AI', 'Prompt Engineering', 'Cloud Computing'] },
@@ -38,7 +38,7 @@ export const projects = [
     context: 'iSecurify',
     description: 'Extracted, processed, and analyzed cybersecurity data from Wazuh, with automated reporting workflows for findings and dashboards.',
     features: ['Data cleaning and preprocessing with Python and Pandas', 'Analysis of alerts, vulnerabilities, endpoint activity, SCA and FIM data', 'Automated analytical reports and dashboards', 'Risk prioritization and critical security observations'],
-    tech: ['Python', 'Pandas', 'Wazuh', 'Automation'],
+    tech: ['Python', 'Pandas', 'Wazuh', 'Data Reporting'],
   },
   {
     id: 'restaurant',
